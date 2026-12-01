@@ -170,5 +170,40 @@ input[type="button"]{
     .container{
         width: 80%;
     }     
+
+    .title{
+        font-size: 1.5rem;
+    }
+
+    .title-description{
+        font-size: 0.8rem;
+    }
+
+    #password-length{
+        padding: 3px 6px;
+        max-width: 130px;
+    }
+
+    #password-length::placeholder{
+        font-size: 0.7rem;
+    }
+
+    label{
+        font-size: 0.8rem;
+    }
+
+    .checkbox{
+        width: 15px;
+        height: 15px;
+    }
+
+    input[type="button"]{
+        font-size: 0.7rem;
+    }
+
+    .results-container{
+        flex-direction: column;
+        gap: 10px;
+    }
     
 }
