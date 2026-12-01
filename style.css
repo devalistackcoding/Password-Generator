@@ -166,8 +166,9 @@ input[type="button"]{
 }
 
 
-@media (min-width: 600px) {
-  .container{
-    max-width: 100%;
-  }
+@media (min-width:320px)  {
+    .container{
+        width: 80%;
+    }     
+    
 }
