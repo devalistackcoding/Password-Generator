@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Karla:ital,wght@0,200..800;1,200..800&family=Orbitron:wght@400..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="error-container">
+            <h2>A maximum of 15 characters are allowed. Click “OK” to continue.</h2>
+            <button class="error-btn">OK</button>
+        </div>
+        <div>        
+            <h1 class="title">Generate a <span>random password</span></h1>
+            <p class="title-description">Never use an insecure password again.</p>
+        </div>
+        <form action="">
+            <p>
+                <input type="text" name="length" id="password-length" placeholder="Type preferred length">
+            </p>
+            <p class="checkbox-block">
+                <input type="checkbox" name="checkbox" id="symbols" class="checkbox">
+                <label for="symbols"> No Symbols</label>
+            </p>
+            <p class="checkbox-block">
+                <input type="checkbox" name="checkbox" id="numbers" class="checkbox">
+                <label for="numbers"> No Numbers</label>
+            </p>
+            <p>
+                <input type="button" value="Generate passwords" id="generate-btn">
+            </p>
+        </form>
+        <hr>
+        <div class="results-container">
+            <div>
+                <p class="result1" id="result1-el"></p>
+            </div>
+            <div>
+                <p class="result2" id="result2-el"></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
